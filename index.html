@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Furrow &amp; Flow: Ancient Ploughing and Irrigation Tools</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#3A2616">
+<meta name="description" content="Explore traditional ploughing and irrigation tools of ancient agriculture: how they worked and what replaced them.">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700;800&family=Karla:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF2EA;--fg:#17201A;--card:#fff;--muted:#55645A;--line:#D3DBCD;--pl:#8A5A1B;--fl:#1F6482;--btn:#17201A;--btnfg:#EEF2EA;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141A16;--fg:#E8EEE5;--card:#1E2721;--muted:#A5B3A8;--line:#33403A;--pl:#D9A441;--fl:#6DB4D1;--btn:#E8EEE5;--btnfg:#141A16;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141A16;--fg:#E8EEE5;--card:#1E2721;--muted:#A5B3A8;--line:#33403A;--pl:#D9A441;--fl:#6DB4D1;--btn:#E8EEE5;--btnfg:#141A16;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Karla,"Noto Sans Devanagari",system-ui,sans-serif}
+h1,h2,h3{font-family:Alegreya,"Noto Sans Devanagari",Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--fl);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px 48px}
+nav{display:flex;gap:6px;flex-wrap:wrap;padding:14px 0;align-items:center}
+nav b{font:800 22px Alegreya,Georgia,serif;margin-right:auto;text-decoration:none}
+nav a{padding:6px 12px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px}
+nav a.on{background:var(--btn);color:var(--btnfg)}
+.hero{padding:22px 0 18px}
+.hero h1{font-size:clamp(46px,12vw,84px);font-weight:800;letter-spacing:-.02em}
+.hero p{max-width:34em;color:var(--muted);font-size:19px;margin:10px 0 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.panel{display:flex;flex-direction:column;justify-content:flex-end;min-height:230px;padding:18px;border-radius:14px;color:#fff;text-decoration:none}
+.panel h2{font-size:34px}.panel span{font-size:15px;opacity:.9}
+.furrow{background-color:#3A2616;background-image:repeating-linear-gradient(172deg,transparent 0 18px,rgba(217,164,65,.4) 18px 20px)}
+.flow{background-color:#12425A;background-image:repeating-radial-gradient(circle at 0 100%,transparent 0 16px,rgba(109,180,209,.35) 16px 18px)}
+@media(max-width:520px){.split{grid-template-columns:1fr}.panel{min-height:150px}}
+.sec{margin-top:34px}.sec h2{font-size:28px;margin-bottom:8px}
+.search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:inherit;margin:12px 0}
+.list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.item{display:block;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-left-width:6px;border-radius:10px;text-decoration:none}
+.item.p{border-left-color:var(--pl)}.item.i{border-left-color:var(--fl)}
+.item h3{font-size:22px}.item small{color:var(--muted);font-size:14px}
+.tag{font-weight:700;font-size:14px}.p .tag,.tag.p{color:var(--pl)}.i .tag,.tag.i{color:var(--fl)}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.meta dt{font-weight:700}.meta dd{margin:0}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vs div{padding:14px 16px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+@media(max-width:520px){.vs{grid-template-columns:1fr}}
+.btn{display:inline-block;padding:11px 18px;border:0;border-radius:10px;background:var(--btn);color:var(--btnfg);font:700 16px Karla,sans-serif;cursor:pointer;text-decoration:none}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:inherit;cursor:pointer}
+.opt.ok{border-color:#3C8D4B;background:rgba(60,141,75,.18)}.opt.no{border-color:#C0453A;background:rgba(192,69,58,.16)}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:28px}
+.fig{margin:14px 0;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:10px}.fig.p{color:var(--pl)}.fig.i{color:var(--fl)}.fig svg{display:block;width:100%;max-width:420px;margin:0 auto}
+.sci{margin:14px 0;padding:12px 16px;border-left:6px solid var(--fl);background:var(--card);border-radius:10px}
+.tl{list-style:none;margin:18px 0;padding:0 0 0 20px;border-left:3px solid var(--line)}.tl li{position:relative;margin:0 0 22px;padding-left:12px}.tl li::before{content:"";position:absolute;left:-30px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--pl)}.tl li.i::before{background:var(--fl)}.tl b{display:block;font:800 22px Alegreya,Georgia,serif}
+nav select{padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit;font-size:15px}
+.src{padding-left:20px}.src li{margin:0 0 12px}
+.note{color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav id="nav"></nav>
+<main id="app" aria-live="polite"></main>
+</div>
+<script>
+var T=[
+{id:"wooden-plough",n:"Wooden Plough",l:"Hal / Nangar",c:"p",per:"Harappan era onward (ploughed fields found at Kalibangan, c. 2800 BCE)",reg:"Across the Indian subcontinent",mat:"Wood, often with a hardened or iron tip",what:"A simple plough made mostly of wood and pulled by a pair of bullocks joined by a wooden yoke.",how:"The pointed tip scratches a narrow furrow in the soil instead of turning it over. The farmer steers with the handle while the bullocks walk ahead.",now:"Tractor-drawn mould-board and disc ploughs that turn a wider, deeper strip of soil."},
+{id:"iron-ploughshare",n:"Iron Ploughshare",l:"Phal",c:"p",per:"Spread widely in the Ganga plains from about 600 BCE",reg:"North India, later across the subcontinent",mat:"Forged iron fitted on a wooden plough body",what:"A pointed iron blade fixed to the front of the plough.",how:"Iron is harder than wood or stone, so it could cut through heavy, sticky river soil. This opened up larger fields for crops such as rice and wheat.",now:"Hardened steel ploughshares and rotavator blades."},
+{id:"seed-drill",n:"Seed Drill",l:"Nai / Tifan",c:"p",per:"Used in India for centuries, long before Europe’s version (1701)",reg:"Deccan, western and southern India",mat:"Wooden frame with bamboo or hollow tubes",what:"A funnel and tube fixed behind the plough that drops seeds into the furrow.",how:"As the plough opens the furrow, a helper pours seeds into the funnel. They fall through the tube in a neat line. This saves seed and makes weeding easier.",now:"Tractor-mounted seed drills and precision planters."},
+{id:"patela",n:"Leveller and Harrow",l:"Patela",c:"p",per:"Ancient, and still used in some villages",reg:"Across India",mat:"Heavy wooden plank or beam",what:"A heavy plank dragged across a ploughed field.",how:"Bullocks drag it, often with a person standing on it for extra weight. It breaks clods, levels the surface and covers the seeds with soil.",now:"Laser land levellers and rotary tillers."},
+{id:"kudali",n:"Hand Hoe and Spade",l:"Kudali / Phawda",c:"p",per:"Ancient, and still used today",reg:"Across India",mat:"Wooden handle with a forged iron blade",what:"A short-handled digging tool for places where animals and ploughs cannot reach.",how:"Farmers use it to dig small plots, break soil, weed and cut little channels that guide water to plants.",now:"Power tillers and mini-tillers."},
+{id:"dhenkli",n:"Shaduf",l:"Dhenkli / Shaduf",c:"i",per:"In use since about 2000 BCE or earlier",reg:"Mesopotamia and Egypt; similar lever lifts in eastern India",mat:"Wooden pole and post, stone or clay counterweight, bucket",what:"A long pole balanced on a post, with a bucket on one end and a heavy weight on the other.",how:"The farmer pulls the bucket down into a pond or river. The counterweight helps lift it, and the pole swings the water over to a field channel. It works on the lever principle.",now:"Electric and diesel pump sets."},
+{id:"rahat",n:"Persian Wheel",l:"Rahat / Araghatta",c:"i",per:"Widely used in India by the medieval period; described in Babur’s memoirs (1500s)",reg:"North India: Punjab, Haryana, Uttar Pradesh, Rajasthan",mat:"Wood, rope or chain, clay pots",what:"A wheel over a well carrying a loop of rope or chain with pots tied to it.",how:"A bullock walks in a circle and turns a horizontal wheel. Gears turn the vertical wheel, so the pots dip into the well, fill, rise and tip into a channel at the top.",now:"Submersible and centrifugal pumps."},
+{id:"charas",n:"Leather Bucket Lift",l:"Charas / Mot",c:"i",per:"Ancient, used for many centuries",reg:"Punjab, Rajasthan, Gujarat and central India",mat:"Leather bag, rope, wooden pulley",what:"A large leather bag lowered into a well and hauled up by bullocks.",how:"The rope runs over a pulley at the well. Bullocks walk down a slope and pull the full bag up, where it empties into a channel. They walk back and the bag drops again.",now:"Electric borewell pumps."},
+{id:"stepwell",n:"Stepwell",l:"Baoli / Vav",c:"i",per:"Built over many centuries; Rani ki Vav in Gujarat dates to the 11th century",reg:"Gujarat, Rajasthan, Delhi",mat:"Stone and brick",what:"A deep well with steps leading down to the water.",how:"The steps let people reach water even when the level dropped after the monsoon. Water could be lifted to nearby fields, and the cool chambers gave shelter from the heat.",now:"Groundwater recharge pits and borewells."},
+{id:"eri-tank",n:"Tank",l:"Eri / Kere",c:"i",per:"In use for well over a thousand years",reg:"Tamil Nadu and Karnataka",mat:"Earth embankments and stone sluices",what:"A large man-made pond that stores monsoon rainwater.",how:"An earthen bund catches rain flowing from higher ground. Sluices release the water through channels to the fields below. Tanks were often linked in a chain so overflow passed to the next one.",now:"Reservoirs, dams and canal networks."}
+];
+T.push(
+{id:"yoke",n:"Yoke and Bullock Team",l:"Juaa (yoke)",c:"p",per:"Ancient; bullock models and carts are known from the Harappan period",reg:"Across India",mat:"Wooden beam with rope or leather straps",what:"A wooden beam placed over the necks of two bullocks and linked to the plough.",how:"The yoke makes both animals pull together, and the farmer steers them with voice and a light rope. It turns animal strength into steady pulling force.",now:"Tractors and power tillers."},
+{id:"sickle",n:"Sickle",l:"Hasiya / Darati",c:"p",per:"Ancient; used since the earliest farming",reg:"Across India",mat:"Curved iron blade with a wooden handle",what:"A curved metal blade with a short handle, used to cut ripe crops.",how:"The farmer grips a bunch of stems with one hand and cuts them with a pulling stroke. The curve holds the stems against the blade as it cuts.",now:"Reaper machines and combine harvesters."},
+{id:"kuhl",n:"Kuhl Channel",l:"Kuhl",c:"i",per:"Traditional for centuries",reg:"Hills of Himachal Pradesh",mat:"Earth channels lined with stone",what:"A narrow channel that carries stream or glacier water along a hillside to terraced fields.",how:"Villagers divert water from a stream upstream and guide it across the slope. Fields share the water in turn.",now:"Pipelines and lift irrigation schemes."},
+{id:"ahar-pyne",n:"Ahar-Pyne System",l:"Ahar and Pyne",c:"i",per:"Traditional for centuries",reg:"South Bihar",mat:"Earth embankments and channels",what:"A catchment basin (ahar) with embankments on three sides, fed by long channels (pynes) from rivers.",how:"Pynes carry river and hill-stream water into the ahar. The stored water is then released to the fields. It suits the gentle slope of South Bihar.",now:"Canals and check dams."}
+);
+var SCI={
+"wooden-plough":"The farmer’s pull travels along the beam to the tip. A narrow tip puts that force on a small area, so pressure is high and the soil splits (pressure = force ÷ area).",
+"iron-ploughshare":"Hard iron wears slowly, and its sharp edge concentrates force on a thin line, so soil is cut with less effort.",
+"seed-drill":"Seeds fall through the tube under gravity. The plough’s steady walking speed spaces them evenly along the furrow.",
+"patela":"A person standing on the plank adds weight. More downward force crushes clods and presses seeds in, while the bullocks must overcome friction with the ground.",
+"kudali":"A swinging handle builds speed, and so kinetic energy, at the blade. The sharp edge puts that energy on a small area of soil.",
+"dhenkli":"This is a lever on a pivot. The counterweight’s torque cancels much of the full bucket’s weight, so a small extra pull lifts it.",
+"rahat":"Gears change the direction of rotation: the bullock turns a horizontal wheel and the gears turn the vertical one. Pots fill by dipping and empty by tipping, using gravity.",
+"charas":"A pulley turns a horizontal pull into an upward lift, so bullocks walking away from the well can raise the water bag.",
+"stepwell":"Deep earth and stone chambers stay cool because they conduct heat slowly. Steps let people reach the water at any level as it rises and falls.",
+"eri-tank":"Rain runs downhill into the tank by gravity. Water pressure grows with depth, so the bund is thick at its base.",
+"yoke":"Two animals share the load, so each carries about half of the pulling force. The beam passes their combined pull to the plough.",
+"sickle":"The sharp, curved edge puts force on a very thin line, so a small effort cuts a stem (pressure = force ÷ area).",
+"kuhl":"Water flows by gravity, so the channel is cut at a gentle slope: steep enough to keep it moving, gentle enough not to erode the soil.",
+"ahar-pyne":"The land slopes gently, so gravity moves river water along the pynes into the basin without any pump."};
+var D={
+"wooden-plough":'<path d="M20 38L140 76M140 76L168 24M140 76L152 100M140 76L124 100"/><circle cx="20" cy="38" r="6"/>',
+"iron-ploughshare":'<path d="M55 95H145L100 30Z" fill="currentColor" fill-opacity=".25"/><path d="M100 30V10"/><circle cx="100" cy="70" r="5"/>',
+"seed-drill":'<path d="M78 18H122L106 46H94ZM100 46V92"/><circle cx="60" cy="97" r="2.5" fill="currentColor"/><circle cx="100" cy="97" r="2.5" fill="currentColor"/><circle cx="140" cy="97" r="2.5" fill="currentColor"/><circle cx="100" cy="64" r="3" fill="currentColor"/>',
+"patela":'<rect x="55" y="62" width="90" height="14" rx="3" fill="currentColor" fill-opacity=".25"/><path d="M55 69L12 40M145 69L188 40M100 53V62"/><circle cx="100" cy="46" r="7"/>',
+"kudali":'<path d="M52 18L116 82"/><path d="M116 82L150 66L160 94L128 98Z" fill="currentColor" fill-opacity=".25"/>',
+"dhenkli":'<path d="M100 98V44M36 66L164 34M36 66V84M26 84H46L43 96H29Z"/><circle cx="164" cy="34" r="10" fill="currentColor" fill-opacity=".35"/>',
+"rahat":'<circle cx="100" cy="44" r="30"/><path d="M100 14V74M70 44H130M79 23L121 65M121 23L79 65M70 80V104M130 80V104"/><circle cx="100" cy="44" r="30" stroke-width="8" stroke-dasharray="0 23.56"/>',
+"charas":'<circle cx="60" cy="28" r="9"/><path d="M51 28V82M69 28L150 66M156 76V96M178 76V96"/><ellipse cx="51" cy="90" rx="9" ry="8" fill="currentColor" fill-opacity=".3"/><rect x="150" y="56" width="34" height="20" rx="6" fill="currentColor" fill-opacity=".25"/>',
+"stepwell":'<path d="M14 18H48V38H82V58H116V78H150V98H190"/><rect x="152" y="86" width="38" height="12" fill="currentColor" fill-opacity=".35" stroke="none"/>',
+"eri-tank":'<path d="M18 62L48 40H152L182 62ZM182 74H198"/><path d="M30 62Q100 104 170 62Z" fill="currentColor" fill-opacity=".3"/>',
+"yoke":'<path d="M30 40H170M58 40V62Q58 74 70 74H78Q90 74 90 62V40M112 40V62Q112 74 124 74H132Q144 74 144 62V40M100 40V92"/>',
+"sickle":'<path d="M52 82Q44 30 128 32"/><path d="M52 82L36 100" stroke-width="8"/>',
+"kuhl":'<path d="M10 100L84 20L158 100"/><path d="M84 46Q120 54 138 76Q160 92 196 90" stroke-dasharray="6 5"/>',
+"ahar-pyne":'<path d="M30 28V74H110V28M110 52H196M150 52L184 28"/><rect x="33" y="50" width="74" height="22" fill="currentColor" fill-opacity=".3" stroke="none"/>'};
+var TL=[
+{y:"c. 2800 BCE",t:"Ploughed fields at Kalibangan show the wooden plough was in use in the Harappan era.",id:"wooden-plough"},
+{y:"c. 2000 BCE",t:"The shaduf, a lever for lifting water, is in use in Mesopotamia and Egypt.",id:"dhenkli"},
+{y:"c. 600 BCE",t:"Iron ploughshares spread across the Ganga plains and open up heavy soils.",id:"iron-ploughshare"},
+{y:"11th century CE",t:"Rani ki Vav, a grand stepwell, is built at Patan in Gujarat.",id:"stepwell"},
+{y:"1500s CE",t:"Babur’s memoirs describe the Persian wheel used for irrigation in North India.",id:"rahat"},
+{y:"1701",t:"Jethro Tull builds his seed drill in Europe. Indian seed drills were much older.",id:"seed-drill"},
+{y:"Today",t:"Tractors, pumps and drip systems have replaced many tools, but some are still used or restored."}];
+function fig(t){return '<figure class="fig '+t.c+'"><svg viewBox="0 0 200 110" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Simple diagram of the '+t.n+'"><path d="M5 102H195" opacity=".35"/>'+D[t.id]+'</svg></figure>'}
+var UI={
+en:{home:"Home",tools:"Tools",timeline:"Timeline",sources:"Sources",quiz:"Quiz",about:"About",tag:"The tools that opened the soil and carried water to the crops in ancient agriculture.",pc:"7 ploughing and farm tools",ic:"7 irrigation tools",start:"Start here",test:"Test yourself",all:"All tools",pt:"Ploughing tools",it:"Irrigation tools",search:"Search by name, local name or region",none:"No tools match that search. Try a shorter word.",cp:"Ploughing",ci:"Irrigation",also:"Also called",period:"Period",region:"Region",mat:"Material",how:"How it works",sci:"Science behind it",tn:"Then and now",then:"Then",now:"Now",prev:"Previous:",next:"Next:",tlh:"Timeline",tln:"Dates are approximate. Tap a tool name to read more.",srcp:"These are good places to read more and to check the facts in this app.",srcn:"The app gives simplified summaries. Check dates and details in these sources before relying on them.",abh:"About this app",abp:"Furrow & Flow is a student project on traditional ploughing and irrigation tools in ancient agriculture. It covers fourteen tools, how each one works, and what replaced it today.",abn:"Dates and regions are simplified for learning. For exact details, see the Sources page.",browse:"Browse tools"},
+hi:{home:"होम",tools:"औज़ार",timeline:"समयरेखा",sources:"स्रोत",quiz:"प्रश्नोत्तरी",about:"परिचय",tag:"प्राचीन खेती में मिट्टी जोतने और फ़सलों तक पानी पहुँचाने वाले औज़ार।",pc:"जुताई और खेती के 7 औज़ार",ic:"सिंचाई के 7 औज़ार",start:"यहाँ से शुरू करें",test:"खुद को परखें",all:"सभी औज़ार",pt:"जुताई के औज़ार",it:"सिंचाई के औज़ार",search:"नाम, स्थानीय नाम या क्षेत्र से खोजें",none:"कोई औज़ार नहीं मिला।",cp:"जुताई",ci:"सिंचाई",also:"अन्य नाम:",period:"काल",region:"क्षेत्र",mat:"सामग्री",how:"यह कैसे काम करता है",sci:"इसके पीछे का विज्ञान",tn:"तब और अब",then:"तब",now:"अब",prev:"पिछला:",next:"अगला:",tlh:"समयरेखा",tln:"तिथियाँ लगभग हैं। अधिक पढ़ने के लिए औज़ार के नाम पर टैप करें।",srcp:"अधिक पढ़ने और इस ऐप के तथ्य जाँचने के लिए ये अच्छे स्रोत हैं।",srcn:"ऐप में सरल सारांश दिए गए हैं। भरोसा करने से पहले इन स्रोतों में तिथियाँ और विवरण जाँच लें।",abh:"इस ऐप के बारे में",abp:"फ़रो एंड फ़्लो प्राचीन खेती के पारंपरिक जुताई और सिंचाई के औज़ारों पर एक छात्र परियोजना है। इसमें चौदह औज़ार, उनके काम करने का तरीका और आज के विकल्प शामिल हैं।",abn:"तिथियाँ और क्षेत्र सीखने के लिए सरल रखे गए हैं। सटीक जानकारी के लिए स्रोत पृष्ठ देखें।",browse:"औज़ार देखें"},
+mr:{home:"मुखपृष्ठ",tools:"अवजारे",timeline:"कालरेषा",sources:"स्रोत",quiz:"प्रश्नमंजुषा",about:"परिचय",tag:"प्राचीन शेतीत माती नांगरणारी आणि पिकांपर्यंत पाणी पोहोचवणारी अवजारे.",pc:"नांगरणी व शेतीची 7 अवजारे",ic:"सिंचनाची 7 अवजारे",start:"येथून सुरुवात करा",test:"स्वतःची परीक्षा घ्या",all:"सर्व अवजारे",pt:"नांगरणीची अवजारे",it:"सिंचनाची अवजारे",search:"नाव, स्थानिक नाव किंवा प्रदेशानुसार शोधा",none:"एकही अवजार सापडले नाही.",cp:"नांगरणी",ci:"सिंचन",also:"इतर नावे:",period:"काळ",region:"प्रदेश",mat:"साहित्य",how:"हे कसे काम करते",sci:"यामागील विज्ञान",tn:"तेव्हा आणि आता",then:"तेव्हा",now:"आता",prev:"मागील:",next:"पुढील:",tlh:"कालरेषा",tln:"तारखा अंदाजे आहेत. अधिक वाचण्यासाठी अवजाराच्या नावावर टॅप करा.",srcp:"अधिक वाचण्यासाठी आणि या अॅपमधील तथ्ये पडताळण्यासाठी हे चांगले स्रोत आहेत.",srcn:"अॅपमध्ये सोपे सारांश दिले आहेत. विश्वास ठेवण्यापूर्वी या स्रोतांमध्ये तारखा व तपशील तपासा.",abh:"या अॅपविषयी",abp:"फरो अँड फ्लो हा प्राचीन शेतीतील पारंपरिक नांगरणी व सिंचन अवजारांवरील विद्यार्थी प्रकल्प आहे. यात चौदा अवजारे, ती कशी काम करतात आणि आज त्यांची जागा काय घेते हे दिले आहे.",abn:"तारखा व प्रदेश शिकण्यासाठी सोपे ठेवले आहेत. अचूक माहितीसाठी स्रोत पृष्ठ पहा.",browse:"अवजारे पहा"}};
+var NM={
+hi:{"wooden-plough":"लकड़ी का हल","iron-ploughshare":"लोहे की हल-फाल","seed-drill":"बीज बुवाई यंत्र","patela":"पाटा (समतलक)","kudali":"कुदाली और फावड़ा","dhenkli":"शादूफ़ (ढेंकली)","rahat":"फ़ारसी रहट","charas":"चमड़े का मोट","stepwell":"बावड़ी","eri-tank":"एरी तालाब","yoke":"जुआ और बैल जोड़ी","sickle":"हँसिया","kuhl":"कूहल नहर","ahar-pyne":"आहर-पइन प्रणाली"},
+mr:{"wooden-plough":"लाकडी नांगर","iron-ploughshare":"लोखंडी फाळ","seed-drill":"पेरणी यंत्र (तिफन)","patela":"वखर (सपाटीकरण)","kudali":"कुदळ आणि फावडे","dhenkli":"शादूफ (ढेंकली)","rahat":"पर्शियन रहाट","charas":"चामडी मोट","stepwell":"पायऱ्यांची विहीर (बारव)","eri-tank":"एरी तलाव","yoke":"जू आणि बैलजोडी","sickle":"विळा","kuhl":"कूहल कालवा","ahar-pyne":"आहर-पइन पद्धत"}};
+var WH={
+hi:{"wooden-plough":"मुख्यतः लकड़ी से बना सरल हल, जिसे जुए से जुड़े दो बैल खींचते हैं।","iron-ploughshare":"हल के आगे लगा नुकीला लोहे का फल।","seed-drill":"हल के पीछे लगी कीप और नली, जो बीज को कूँड़ में गिराती है।","patela":"जुते हुए खेत पर घसीटा जाने वाला भारी तख़्ता।","kudali":"छोटे हत्थे वाला खोदने का औज़ार, वहाँ के लिए जहाँ हल नहीं पहुँचता।","dhenkli":"खंभे पर संतुलित लंबी बल्ली, जिसके एक सिरे पर बाल्टी और दूसरे पर भारी वज़न होता है।","rahat":"कुएँ के ऊपर लगा पहिया, जिस पर रस्सी या ज़ंजीर में घड़े बँधे होते हैं।","charas":"चमड़े का बड़ा थैला, जिसे कुएँ में उतारकर बैल खींचते हैं।","stepwell":"गहरा कुआँ, जिसमें पानी तक सीढ़ियाँ जाती हैं।","eri-tank":"मानसून का वर्षा-जल जमा करने वाला बड़ा मानव-निर्मित तालाब।","yoke":"दो बैलों की गर्दन पर रखी लकड़ी की पट्टी, जो हल से जुड़ी होती है।","sickle":"पकी फ़सल काटने के लिए छोटे हत्थे वाला मुड़ा हुआ धातु का फल।","kuhl":"संकरी नहर, जो धारा या हिमनद का पानी पहाड़ी ढलान से सीढ़ीदार खेतों तक ले जाती है।","ahar-pyne":"तीन ओर बाँध वाला जलग्रहण कुंड (आहर), जिसमें नदियों से लंबी नालियाँ (पइन) पानी लाती हैं।"},
+mr:{"wooden-plough":"प्रामुख्याने लाकडाचा साधा नांगर, जो जुंपलेले दोन बैल ओढतात.","iron-ploughshare":"नांगराच्या पुढच्या टोकाला बसवलेला टोकदार लोखंडी फाळ.","seed-drill":"नांगराच्या मागे बसवलेले नरसाळे आणि नळी, जी बी सरीत सोडते.","patela":"नांगरलेल्या शेतावरून ओढली जाणारी जड लाकडी फळी.","kudali":"लहान दांड्याचे खोदण्याचे अवजार, जिथे नांगर पोहोचत नाही तिथे वापरतात.","dhenkli":"खांबावर तोललेला लांब दांडा; एका टोकाला बादली आणि दुसऱ्या टोकाला जड वजन.","rahat":"विहिरीवर बसवलेले चाक, ज्यावर दोरी किंवा साखळीला घागरी बांधलेल्या असतात.","charas":"चामड्याची मोठी पिशवी, जी विहिरीत सोडून बैल ओढतात.","stepwell":"खोल विहीर, जिच्या पाण्यापर्यंत पायऱ्या जातात.","eri-tank":"पावसाळ्यातील पावसाचे पाणी साठवणारा मोठा मानवनिर्मित तलाव.","yoke":"दोन बैलांच्या मानेवर ठेवलेली लाकडी दांडी, जी नांगराला जोडलेली असते.","sickle":"पिकलेले पीक कापण्यासाठी लहान दांड्याचे वाकडे धातूचे पाते.","kuhl":"अरुंद कालवा, जो ओढ्याचे किंवा हिमनदीचे पाणी डोंगर उतारावरून पायऱ्यांच्या शेतांपर्यंत नेतो.","ahar-pyne":"तीन बाजूंनी बांध असलेले पाणलोट तळे (आहर), ज्यात नद्यांतून लांब पाट (पइन) पाणी आणतात."}};
+var SRC=[
+["NCERT history textbooks (Classes 6–12)","Early farming, the Harappan civilisation, iron age agriculture and irrigation."],
+["Indian Council of Agricultural Research (ICAR)","Reports and articles on traditional farming and water-harvesting systems."],
+["Archaeological Survey of India (ASI)","Excavation reports for Harappan sites such as Kalibangan."],
+["UNESCO World Heritage listing for Rani ki Vav","Details on the Patan stepwell and its history."],
+["The Baburnama (Babur’s memoirs)","Babur’s notes on irrigation methods in North India."],
+["Encyclopaedia Britannica and Wikipedia","Good starting points for the shaduf, Persian wheel, seed drill and stepwells. Always follow their references."]];
+var lang="en";try{lang=localStorage.getItem("ff-lang")||"en"}catch(e){}
+function u(k){return (UI[lang]&&UI[lang][k])||UI.en[k]}
+function nm(t){return (NM[lang]&&NM[lang][t.id])||t.n}
+function wh(t){return (WH[lang]&&WH[lang][t.id])||t.what}
+function cat(c){return u(c==="p"?"cp":"ci")}
+function timeline(){app.innerHTML='<section class="sec"><h2>'+u("tlh")+'</h2><p class="note">'+u("tln")+'</p><ol class="tl">'+TL.map(function(e){var k=e.id?T[find(e.id)]:null;return '<li class="'+(k?k.c:"p")+'"><b>'+e.y+'</b>'+e.t+(k?' <a href="#'+k.id+'">'+nm(k)+'</a>':'')+'</li>'}).join("")+'</ol></section>'}
+function sources(){app.innerHTML='<section class="sec"><h2>'+u("sources")+'</h2><p>'+u("srcp")+'</p><ul class="src">'+SRC.map(function(x){return '<li><b>'+x[0]+'</b><br><span class="note">'+x[1]+'</span></li>'}).join("")+'</ul><p class="note">'+u("srcn")+'</p></section>'}
+var Q=[
+{q:"Which tool uses a lever and a counterweight to lift water?",o:["Persian wheel","Shaduf (Dhenkli)","Seed drill","Stepwell"],a:1},
+{q:"What did the seed drill help farmers do?",o:["Level the soil","Lift water from wells","Sow seeds in neat lines","Store monsoon rain"],a:2},
+{q:"Why was an iron ploughshare better than a wooden tip?",o:["It was lighter","It cut through heavy soil more easily","It needed no animals","It lifted water"],a:1},
+{q:"What turned the horizontal wheel of a Persian wheel?",o:["Bullocks walking in a circle","Wind","Steam","Flowing river"],a:0},
+{q:"Which structure stored monsoon rain for fields in South India?",o:["Patela","Kudali","Shaduf","Eri tank"],a:3}
+];
+var app=document.getElementById("app"),nav=document.getElementById("nav");
+var qi=0,score=0,done=false,answered=false;
+function find(id){for(var i=0;i<T.length;i++)if(T[i].id===id)return i;return -1}
+function item(t){return '<li><a class="item '+t.c+'" href="#'+t.id+'"><span class="tag">'+cat(t.c)+'</span><h3>'+nm(t)+'</h3><small>'+t.l+' · '+t.reg+'</small></a></li>'}
+function list(c,term){var s=term.toLowerCase();return T.filter(function(t){return (!c||t.c===c)&&(t.n+" "+nm(t)+" "+t.l+" "+t.reg).toLowerCase().indexOf(s)>-1}).map(item).join("")||'<li class="note">'+u("none")+'</li>'}
+function setNav(h){var L=["home","tools","timeline","sources","quiz","about"],P=["","tools","timeline","sources","quiz","about"];nav.innerHTML='<b>Furrow &amp; Flow</b>'+L.map(function(k,i){return '<a href="#'+P[i]+'"'+(P[i]===h?' class="on" aria-current="page"':'')+'>'+u(k)+'</a>'}).join("")+'<select id="lg" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option></select>';var g=document.getElementById("lg");g.value=lang;document.documentElement.lang=lang;g.onchange=function(){lang=g.value;try{localStorage.setItem("ff-lang",lang)}catch(e){}route()}}
+function home(){app.innerHTML='<section class="hero"><h1>Furrow &amp; Flow</h1><p>'+u("tag")+'</p></section><div class="split"><a class="panel furrow" href="#ploughing"><h2>Furrow</h2><span>'+u("pc")+'</span></a><a class="panel flow" href="#irrigation"><h2>Flow</h2><span>'+u("ic")+'</span></a></div><section class="sec"><h2>'+u("start")+'</h2><ul class="list">'+[0,5,6].map(function(i){return item(T[i])}).join("")+'</ul><p><a class="btn" href="#quiz">'+u("test")+'</a></p></section>'}
+function tools(c,k){app.innerHTML='<section class="sec"><h2>'+u(k)+'</h2><label class="note" for="q">'+u("search")+'</label><input id="q" class="search" type="search" autocomplete="off"><ul class="list" id="ls">'+list(c,"")+'</ul></section>';document.getElementById("q").addEventListener("input",function(e){document.getElementById("ls").innerHTML=list(c,e.target.value)})}
+function detail(i){var t=T[i],p=T[(i+T.length-1)%T.length],n=T[(i+1)%T.length];
+app.innerHTML='<section class="sec"><span class="tag '+t.c+'">'+cat(t.c)+'</span><h2 style="font-size:40px">'+nm(t)+'</h2><p class="note">'+u("also")+' '+t.l+'</p><p>'+wh(t)+'</p>'+fig(t)+'<dl class="meta"><dt>'+u("period")+'</dt><dd>'+t.per+'</dd><dt>'+u("region")+'</dt><dd>'+t.reg+'</dd><dt>'+u("mat")+'</dt><dd>'+t.mat+'</dd></dl><h3>'+u("how")+'</h3><p>'+t.how+'</p><div class="sci"><b>'+u("sci")+'</b><br>'+SCI[t.id]+'</div><h3>'+u("tn")+'</h3><div class="vs"><div><b>'+u("then")+'</b><br>'+nm(t)+'</div><div><b>'+u("now")+'</b><br>'+t.now+'</div></div><div class="pn"><a class="btn" href="#'+p.id+'">'+u("prev")+' '+nm(p)+'</a><a class="btn" href="#'+n.id+'">'+u("next")+' '+nm(n)+'</a></div></section>'}
+function quiz(){if(done){var msg=score>=4?"Excellent work.":score>=3?"Good effort. Review the tools you missed.":"Read the tool pages again and retry.";
+app.innerHTML='<section class="sec"><h2>Quiz result</h2><p style="font-size:24px">You scored '+score+' out of '+Q.length+'.</p><p>'+msg+'</p><button class="btn" id="re">Try again</button> <a class="btn" href="#tools">Review tools</a></section>';
+document.getElementById("re").onclick=function(){qi=0;score=0;done=false;answered=false;quiz()};return}
+var q=Q[qi];app.innerHTML='<section class="sec"><p class="note">Question '+(qi+1)+' of '+Q.length+'</p><h2>'+q.q+'</h2><div id="opts">'+q.o.map(function(o,k){return '<button class="opt" data-k="'+k+'">'+o+'</button>'}).join("")+'</div><p id="fb" class="note"></p><button class="btn" id="nx" hidden>'+(qi===Q.length-1?"See result":"Next question")+'</button></section>';
+answered=false;var bs=app.querySelectorAll(".opt");
+bs.forEach(function(b){b.onclick=function(){if(answered)return;answered=true;var k=+b.dataset.k;if(k===q.a){score++;b.classList.add("ok");document.getElementById("fb").textContent="Correct."}else{b.classList.add("no");bs[q.a].classList.add("ok");document.getElementById("fb").textContent="Not quite. The right answer is highlighted."}
+var nx=document.getElementById("nx");nx.hidden=false;nx.focus();nx.onclick=function(){if(qi===Q.length-1)done=true;else qi++;quiz()}}})}
+function about(){app.innerHTML='<section class="sec"><h2>'+u("abh")+'</h2><p>'+u("abp")+'</p><p class="note">'+u("abn")+'</p><p><a class="btn" href="#tools">'+u("browse")+'</a></p></section>'}
+function route(){var h=location.hash.slice(1);setNav(h==="ploughing"||h==="irrigation"?"tools":find(h)>-1?"tools":h);
+if(h==="")home();else if(h==="tools")tools(null,"all");else if(h==="ploughing")tools("p","pt");else if(h==="irrigation")tools("i","it");
+else if(h==="timeline")timeline();else if(h==="sources")sources();else if(h==="quiz")quiz();else if(h==="about")about();else if(find(h)>-1)detail(find(h));else home();
+window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);route();
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+</script>
+</body>
+</html>
